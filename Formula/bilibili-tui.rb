@@ -1,14 +1,14 @@
 class BilibiliTui < Formula
   desc "A terminal user interface (TUI) client for Bilibili"
   homepage "https://github.com/MareDevi/bilibili-tui"
-  version "1.1.0"
+  version "1.1.1"
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/MareDevi/bilibili-tui/releases/download/v1.1.0/bilibili-tui-aarch64-apple-darwin.tar.xz"
-    sha256 "89d9e47013e40cbe05e21b481dfd98ed1e03efaf4068aaa68ec6ce7b6a495dee"
+    url "https://github.com/MareDevi/bilibili-tui/releases/download/v1.1.1/bilibili-tui-aarch64-apple-darwin.tar.xz"
+    sha256 "b5c0a139c20ece7be118c1c420906593a38bef7de448b1e5ee5fd857229c780e"
   end
   if OS.linux? && Hardware::CPU.intel?
-    url "https://github.com/MareDevi/bilibili-tui/releases/download/v1.1.0/bilibili-tui-x86_64-unknown-linux-gnu.tar.xz"
-    sha256 "9b263db451ebc950a0821a270f48f38da505ca73c5f2d29f9f26c2faba1fd742"
+    url "https://github.com/MareDevi/bilibili-tui/releases/download/v1.1.1/bilibili-tui-x86_64-unknown-linux-gnu.tar.xz"
+    sha256 "9dfcd7980247cdb2d03833c92aede929d1f299b503823d97822e6ad280175956"
   end
   license "MIT"
 
